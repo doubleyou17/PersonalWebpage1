@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kyla Sophia</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #eef6f9; /* soft medical background */
+    color: #1e293b;
+    display: flex;
+    justify-content: center;
+    padding: 60px;
+}
+
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+    width: 100%;
+    max-width: 1500px;
+    gap: 40px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 360px;
+    background: #0f766e; /* medical teal */
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.sidebar img {
+    width: 150px;
+    border-radius: 50%;
+    margin-bottom: 25px;
+    border: 4px solid #ccfbf1;
+}
+
+.sidebar h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.sidebar p {
+    font-size: 16px;
+    color: #ccfbf1;
+}
+
+.info {
+    margin-top: 30px;
+    text-align: left;
+}
+
+.info p {
+    margin: 12px 0;
+    font-size: 15px;
+}
+
+/* MAIN CONTENT */
+.main {
+    flex: 1;
+    background: #ffffff;
+    border-radius: 25px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* NAV */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #0f766e;
+    margin-left: 25px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.nav a:hover {
+    color: #134e4a;
+}
+
+/* ABOUT */
+.about h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #0f766e;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 2;
+    text-align: justify; /* ✅ JUSTIFIED */
+    color: #334155;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: #f8fafc;
+    padding: 25px;
+    border-radius: 20px;
+    border-left: 6px solid #0f766e;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #0f766e;
+}
+
+.card p {
+    font-size: 15px;
+    color: #475569;
+    text-align: justify; /* ✅ JUSTIFIED */
+    line-height: 1.8;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <img src="profile.jpg" alt="profile">
+        <h2>Kyla Sophia S. Montajes</h2>
+        <p>Radiologic Technologist</p>
+
+        <div class="info">
+            <p><b>Email:</b> Kylasophia05@gmail.com</p>
+            <p><b>Phone:</b> +63 9123456789</p>
+            <p><b>Location:</b> Philippines</p>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+
+        <!-- NAV -->
+        <div class="nav">
+            <div><b>Personal Webpage</b></div>
+            <div>
+                
+                <a href="#">About</a>
+            </div>
+        </div>
+
+        <!-- ABOUT -->
+        <div class="about">
+            <h1>About Me</h1>
+            <p>
+                I am a dedicated second-year Radiologic Technology student with a focus on clinical precision and patient-centered care. 
+                While I prioritize a balanced approach to my education, I pride myself on a consistent and reliable academic record, ensuring that every technical task and medical module is completed to a high standard. My journey is defined by a strong work ethic and a commitment to mastering the complexities of medical imaging and radiation physics.
+            </p>
+        </div>
+
+        <!-- CARDS -->
+        <div class="cards">
+            <div class="card">
+                <h3>Clinical Practicum & Field Experience</h3>
+                <p>As a second-year student, I have transitioned from the classroom laboratory 
+                    to high-volume clinical environments. My rotations at 
+                    GSDMSFI have allowed me to apply radiographic 
+                    principles in real-time, performing diagnostic imaging for a 
+                    diverse patient demographic. I am proficient in operating 
+                    stationary and portable X-ray systems, with a strong focus on 
+                    maintaining sterile fields in Surgical C-arm procedures and 
+                    managing the fast-paced demands of Emergency Department imaging.</p>
+            </div>
+
+            <div class="card">
+                <h3>The Journey: Why I Chose Radiologic Technology</h3>
+                <p>My journey into Radiologic Technology began with a fascination for 
+                    the intersection of advanced technology and compassionate patient 
+                    care. Over the past two years, this interest has evolved into a 
+                    dedicated pursuit of diagnostic excellence. I believe that every 
+                    image tells a story, and I am committed to being the skilled 
+                    professional who ensures those stories are told accurately. My 
+                    goal is to serve as a vital link in the diagnostic chain, ensuring 
+                    patient safety while producing high-quality diagnostic results.</p>
+            </div>
+
+            <div class="card">
+                <h3>Technical Skills & Core Competencies</h3>
+                <p>Throughout my academic and clinical career, I have prioritized the 
+                    mastery of anatomy, positioning, and radiation physics. I am fully 
+                    committed to the ALARA (As Low As Reasonably Achievable) 
+                    principle, ensuring minimal radiation exposure to patients through 
+                    precise collimation and technical factor selection. To date, I 
+                    have achieved competencies in a wide range of procedures, 
+                    including thoracic, musculoskeletal, and abdominal imaging, while 
+                    consistently refining my ability to adapt to non-routine trauma 
+                    cases.</p>
+            </div>
+
+            <div class="card">
+                <h3>Professional Evolution & Future Aspirations</h3>
+                <p>Being a Radiologic Technology student is a process of continuous 
+                    learning. As I move toward graduation and my board exams, I am 
+                    actively exploring post-primary pathways, with a specific interest 
+                    in [CT/MRI/Interventional Radiology]. I am dedicated to staying 
+                    current with emerging imaging trends and plan to contribute to the 
+                    field through lifelong learning and professional advocacy. My 
+                    current focus is on mastering complex positioning and improving 
+                    patient throughput without compromising the quality of care.</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
